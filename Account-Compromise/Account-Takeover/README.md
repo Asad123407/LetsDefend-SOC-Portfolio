@@ -1,3 +1,3 @@
-# Account Takeover
+# Захват учётной записи
 
-Reports investigating suspected account takeover activity will be added here.
+Здесь будут размещаться отчёты о расследовании подозрительной активности, связанной с возможным захватом учётных записей.
