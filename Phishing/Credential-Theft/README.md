@@ -1,3 +1,3 @@
-# Credential Theft
+# Кража учётных данных
 
-Reports involving credential-harvesting attempts and related alerts will be added here.
+Здесь будут размещаться отчёты о попытках похищения учётных данных и связанных с ними оповещениях безопасности.
