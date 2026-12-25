@@ -1,3 +1,3 @@
-# Directory Traversal
+# Обход каталогов (Directory Traversal)
 
-Investigation reports for directory traversal alerts will be added here.
+Здесь будут размещаться отчёты о расследовании оповещений, связанных с попытками обхода каталогов и доступа к файлам за пределами разрешённой директории.
