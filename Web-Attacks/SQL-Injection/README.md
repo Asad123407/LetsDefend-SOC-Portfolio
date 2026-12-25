@@ -1,3 +1,3 @@
-# SQL Injection
+# SQL-инъекции (SQL Injection)
 
-Investigation reports for SQL injection alerts will be added here.
+Здесь будут размещаться отчёты о расследовании попыток SQL-инъекций и связанных с ними оповещений безопасности.
