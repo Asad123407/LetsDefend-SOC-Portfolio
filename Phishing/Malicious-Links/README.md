@@ -1,3 +1,3 @@
-# Malicious Links
+# Вредоносные ссылки
 
-Reports investigating suspicious URLs, domains, and redirects will be added here.
+Здесь будут размещаться отчёты о расследовании подозрительных URL-адресов, доменов и перенаправлений.
