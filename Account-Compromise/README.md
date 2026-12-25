@@ -1,6 +1,6 @@
-# Account Compromise
+# Компрометация учётных записей
 
-- [Unauthorized Login](Unauthorized-Login/README.md)
-- [Account Takeover](Account-Takeover/README.md)
+- [Несанкционированный вход](Unauthorized-Login/README.md)
+- [Захват учётной записи](Account-Takeover/README.md)
 
-No investigation is claimed until a report is added.
+Расследование не считается выполненным, пока в эту категорию не добавлен соответствующий отчёт.
