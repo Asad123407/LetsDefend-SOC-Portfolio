@@ -1,3 +1,3 @@
-# Incident Response
+# Реагирование на инциденты
 
-Reports documenting incident handling, containment recommendations, recovery considerations, and lessons learned will be added here.
+Здесь будут размещаться отчёты об обработке инцидентов, рекомендациях по сдерживанию угроз, восстановлении и выводах по результатам расследований.
