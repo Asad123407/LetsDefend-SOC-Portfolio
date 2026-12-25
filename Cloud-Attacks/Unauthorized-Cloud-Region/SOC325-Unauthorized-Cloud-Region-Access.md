@@ -80,7 +80,7 @@
 
 ## 10. Источники
 - Оповещение LetsDefend: SOC325 — Unauthorized Cloud Region Access Attempt
-- [Официальный отчёт лабораторной работы по безопасности](https://download.cyberlearn.academy/download/download?url=https://files-ld.s3.us-east-2.amazonaws.com/Alert-Reports/277ef695-e75d-4501-bd81-3073a9356df1-unauthorized-cloud-region-access-attempt.pdf)
+- [Официальный отчёт лабораторной работы по безопасности](Официальная ссылка на исходный отчёт не подтверждена; ссылка удалена после проверки.)
 - Идентификаторы MITRE ATT&CK, указанные в лабораторной работе: T1586, T1078, T1133, T1535
 
 ---
