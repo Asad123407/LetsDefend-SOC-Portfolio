@@ -1,36 +1,36 @@
-# Investigation Report: [Case Name]
+# Шаблон отчёта о расследовании: [Название случая]
 
-## 1. Alert Overview
-- **Alert name:**
-- **Date:**
-- **Severity:**
-- **Source / platform:**
-- **Environment:** Authorized training lab
+## 1. Обзор оповещения
+- **Название оповещения:**
+- **Дата:**
+- **Уровень критичности:**
+- **Источник / платформа:**
+- **Среда:** разрешённая учебная лаборатория
 
-## 2. Initial Assessment
-What triggered the alert? What was the initial hypothesis?
+## 2. Первичная оценка
+Что вызвало оповещение? Какова была первоначальная гипотеза?
 
-## 3. Evidence Collected
-List relevant logs, timestamps, source/destination IPs, domains, file hashes, usernames, processes, and other indicators. Include only evidence actually observed.
+## 3. Собранные доказательства
+Укажи относящиеся к делу журналы, временные метки, IP-адреса источника и назначения, домены, хеши файлов, имена пользователей, процессы и другие индикаторы. Включай только те данные, которые действительно наблюдались.
 
-## 4. Investigation
-Document the steps taken, queries used, and reasoning behind each step.
+## 4. Расследование
+Опиши выполненные шаги, использованные запросы и логику каждого действия.
 
-## 5. Findings
-Explain what the evidence confirms and what remains uncertain.
+## 5. Результаты
+Объясни, что подтверждают собранные данные и какие вопросы остаются без ответа.
 
-## 6. Verdict
-- **Classification:** True Positive / False Positive / Inconclusive
-- **Reasoning:**
+## 6. Итоговый вердикт
+- **Классификация:** True Positive / False Positive / Inconclusive
+- **Обоснование:**
 
-## 7. Recommended Actions
-List appropriate containment, remediation, escalation, or monitoring recommendations. Distinguish recommendations from actions actually performed.
+## 7. Рекомендуемые действия
+Перечисли подходящие меры по сдерживанию угрозы, устранению проблемы, передаче инцидента ответственным специалистам или дальнейшему мониторингу. Отделяй рекомендации от действий, которые действительно были выполнены.
 
-## 8. Lessons Learned
-What did this case teach you?
+## 8. Полученные знания
+Чему научил этот случай?
 
-## 9. References
-Links to relevant lab material or public documentation.
+## 9. Источники
+Ссылки на материалы лабораторной работы или общедоступную техническую документацию.
 
 ---
-*Training-lab report. Do not include credentials, secrets, or sensitive personal data.*
+*Отчёт по учебной лабораторной работе. Не указывай пароли, секреты и конфиденциальные персональные данные.*
