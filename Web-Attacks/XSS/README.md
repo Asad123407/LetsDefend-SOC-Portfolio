@@ -1,3 +1,3 @@
-# Cross-Site Scripting (XSS)
+# Межсайтовый скриптинг (Cross-Site Scripting, XSS)
 
-Investigation reports for XSS alerts will be added here.
+Здесь будут размещаться отчёты о расследовании оповещений, связанных с межсайтовым выполнением сценариев (XSS).
