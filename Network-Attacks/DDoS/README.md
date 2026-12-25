@@ -1,3 +1,3 @@
-# DDoS
+# Распределённая атака типа «отказ в обслуживании» (DDoS)
 
-Reports investigating denial-of-service alerts and traffic patterns will be added here.
+Здесь будут размещаться отчёты о расследовании оповещений, связанных с отказом в обслуживании, и анализе сетевого трафика.
