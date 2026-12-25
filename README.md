@@ -1,45 +1,45 @@
-# LetsDefend SOC Portfolio
+# Портфолио SOC-аналитика — LetsDefend
 
-A hands-on portfolio documenting my SOC analyst learning journey through LetsDefend labs, alert investigations, and incident analysis.
+Практическое портфолио, в котором я документирую своё обучение на SOC-аналитика: лабораторные задания LetsDefend, расследования оповещений и анализ инцидентов.
 
-The repository is organized by **attack type and investigation area** so that each report is easy to find.
+Репозиторий организован по **типам атак и направлениям расследования**, чтобы нужный отчёт было легко найти.
 
-## Areas of investigation
+## Направления расследований
 
-| Category | Topics |
+| Категория | Темы |
 |---|---|
-| [Web Attacks](Web-Attacks/README.md) | SQL injection, XSS, directory traversal |
-| [Phishing](Phishing/README.md) | Email analysis, malicious URLs, credential theft |
-| [Malware](Malware/README.md) | Suspicious files, malware-related alerts |
-| [Network Attacks](Network-Attacks/README.md) | Brute force, port scanning, denial of service |
-| [Account Compromise](Account-Compromise/README.md) | Unauthorized logins, account takeover |
-| [Endpoint Threats](Endpoint-Threats/README.md) | Suspicious processes, persistence, endpoint alerts |
-| [Cloud Attacks](Cloud-Attacks/README.md) | Suspicious cloud activity and identity events |
-| [SOC Alert Triage](SOC-Alert-Triage/README.md) | Alert validation, prioritization, false-positive analysis |
-| [Incident Response](Incident-Response/README.md) | Investigation, containment recommendations, lessons learned |
+| [Веб-атаки](Web-Attacks/README.md) | SQL-инъекции, XSS, обход каталогов |
+| [Фишинг](Phishing/README.md) | Анализ электронных писем, вредоносные URL, кража учётных данных |
+| [Вредоносное ПО](Malware/README.md) | Подозрительные файлы, оповещения, связанные с вредоносным ПО |
+| [Сетевые атаки](Network-Attacks/README.md) | Перебор паролей, сканирование портов, отказ в обслуживании |
+| [Компрометация учётных записей](Account-Compromise/README.md) | Несанкционированные входы, захват учётных записей |
+| [Угрозы конечным устройствам](Endpoint-Threats/README.md) | Подозрительные процессы, закрепление в системе, оповещения конечных устройств |
+| [Атаки на облачную инфраструктуру](Cloud-Attacks/README.md) | Подозрительная активность в облаке и события, связанные с учётными записями |
+| [Первичная обработка оповещений SOC](SOC-Alert-Triage/README.md) | Проверка оповещений, определение приоритета, анализ ложных срабатываний |
+| [Реагирование на инциденты](Incident-Response/README.md) | Расследование, рекомендации по сдерживанию угроз, выводы |
 
-## Investigation workflow
+## Процесс расследования
 
-For each case, I aim to document:
+Для каждого случая я стремлюсь документировать:
 
-1. Alert overview and initial context
-2. Evidence examined (logs, events, IPs, domains, hashes, and other relevant indicators)
-3. Investigation steps and reasoning
-4. Verdict: True Positive, False Positive, or inconclusive
-5. Impact assessment and recommended next steps
-6. Lessons learned
+1. Обзор оповещения и первоначальный контекст.
+2. Изученные доказательства: журналы, события, IP-адреса, домены, хеши и другие важные индикаторы.
+3. Этапы расследования и логику принятых решений.
+4. Вердикт: True Positive (истинное срабатывание), False Positive (ложное срабатывание) или Inconclusive (недостаточно данных для вывода).
+5. Оценку возможного воздействия и рекомендуемые дальнейшие действия.
+6. Полученные знания и выводы.
 
-## Report template
+## Шаблон отчёта
 
-Use the [Investigation Report Template](Reports/Investigation-Report-Template.md) for consistent documentation.
+Для единообразного оформления используй [шаблон отчёта о расследовании](Reports/Investigation-Report-Template.md).
 
-## Disclaimer
+## Примечание
 
-- This repository is for educational and portfolio purposes.
-- All practical work is performed in authorized training environments, including LetsDefend.
-- Reports will distinguish independent investigations from guided exercises or walkthrough-assisted work.
-- No real organization or third-party system is targeted.
+- Репозиторий создан в образовательных целях и для демонстрации практических навыков.
+- Все практические задания выполняются в разрешённых учебных средах, включая LetsDefend.
+- В отчётах будет отдельно указано, было ли расследование самостоятельным или выполнялось с пошаговыми подсказками и помощью обучающих материалов.
+- Реальные организации и сторонние системы не являются целями этих работ.
 
-## Progress
+## Прогресс
 
-This portfolio is a work in progress. Categories will be populated as I complete and document practical investigations.
+Портфолио находится в процессе развития. Категории будут постепенно заполняться по мере выполнения и документирования практических расследований.
