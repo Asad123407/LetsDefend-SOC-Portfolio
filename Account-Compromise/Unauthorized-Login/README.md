@@ -1,3 +1,3 @@
-# Unauthorized Login
+# Несанкционированный вход
 
-Reports investigating suspicious or unauthorized login activity will be added here.
+Здесь будут размещаться отчёты о расследовании подозрительных попыток входа и случаев несанкционированного доступа к учётным записям.
