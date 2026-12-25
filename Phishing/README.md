@@ -1,7 +1,7 @@
-# Phishing
+# Фишинг (Phishing)
 
-- [Email Analysis](Email-Analysis/README.md)
-- [Malicious Links](Malicious-Links/README.md)
-- [Credential Theft](Credential-Theft/README.md)
+- [Анализ электронных писем](Email-Analysis/README.md)
+- [Вредоносные ссылки](Malicious-Links/README.md)
+- [Кража учётных данных](Credential-Theft/README.md)
 
-No investigation is claimed until a report is added.
+Расследование не считается выполненным, пока в эту категорию не добавлен соответствующий отчёт.
