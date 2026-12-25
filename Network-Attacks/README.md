@@ -1,7 +1,7 @@
-# Network Attacks
+# Сетевые атаки
 
-- [Brute Force](Brute-Force/README.md)
-- [Port Scanning](Port-Scanning/README.md)
-- [DDoS](DDoS/README.md)
+- [Перебор паролей](Brute-Force/README.md)
+- [Распределённая атака типа «отказ в обслуживании» (DDoS)](DDoS/README.md)
+- [Сканирование портов](Port-Scanning/README.md)
 
-No investigation is claimed until a report is added.
+Расследование не считается выполненным, пока в эту категорию не добавлен соответствующий отчёт.
