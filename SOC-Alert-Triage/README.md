@@ -1,3 +1,3 @@
-# SOC Alert Triage
+# Первичная обработка оповещений SOC (SOC Alert Triage)
 
-Reports documenting alert validation, severity assessment, evidence review, and TP/FP decisions will be added here.
+Здесь будут размещаться отчёты о проверке оповещений, оценке их критичности, изучении доказательств и принятии решений о классификации: TP (True Positive — истинное срабатывание) или FP (False Positive — ложное срабатывание).
