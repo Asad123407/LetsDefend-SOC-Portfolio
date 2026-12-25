@@ -1,3 +1,3 @@
-# Email Analysis
+# Анализ электронных писем
 
-Reports analyzing suspicious emails, headers, senders, and attachments will be added here.
+Здесь будут размещаться отчёты об анализе подозрительных электронных писем, их заголовков, отправителей и вложений.
