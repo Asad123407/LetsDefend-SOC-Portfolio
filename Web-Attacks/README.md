@@ -1,9 +1,9 @@
-# Web Attacks
+# Веб-атаки
 
-Reports in this category will cover web-application security alerts and investigations.
+В этой категории будут собраны отчёты о расследовании оповещений безопасности веб-приложений.
 
-- [SQL Injection](SQL-Injection/README.md)
-- [Cross-Site Scripting (XSS)](XSS/README.md)
-- [Directory Traversal](Directory-Traversal/README.md)
+- [SQL-инъекции](SQL-Injection/README.md)
+- [Межсайтовый скриптинг (XSS)](XSS/README.md)
+- [Обход каталогов](Directory-Traversal/README.md)
 
-No investigation is claimed until a report is added.
+Расследование не считается выполненным, пока в эту категорию не добавлен соответствующий отчёт.
