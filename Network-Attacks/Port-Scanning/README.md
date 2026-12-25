@@ -1,3 +1,3 @@
-# Port Scanning
+# Сканирование портов
 
-Reports investigating port-scan alerts and network evidence will be added here.
+Здесь будут размещаться отчёты о расследовании оповещений о сканировании портов и анализе сетевых доказательств.
