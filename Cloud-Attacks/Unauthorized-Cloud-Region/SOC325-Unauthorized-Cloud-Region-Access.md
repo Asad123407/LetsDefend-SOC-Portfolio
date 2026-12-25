@@ -1,87 +1,87 @@
-# Investigation Report: Unauthorized Cloud Region Access Attempt (SOC325)
+# Отчёт о расследовании: попытка доступа из неразрешённого облачного региона (SOC325)
 
-## 1. Alert Overview
-- **Platform:** LetsDefend
-- **Alert / ticket:** SOC325 — Unauthorized Cloud Region Access Attempt
-- **Event ID:** 303
-- **Alert timestamp:** 2024-09-24 08:21:15 UTC+03:00
-- **Severity:** Low
-- **Alert category:** Web Attack
-- **Difficulty:** Easy
-- **Final verdict in lab:** True Positive
-- **Endpoint action:** Blocked
-- **Investigation completed:** 2026-12-25
+## 1. Общая информация об оповещении
+- **Платформа:** LetsDefend
+- **Оповещение / тикет:** SOC325 — Unauthorized Cloud Region Access Attempt
+- **ID события:** 303
+- **Время оповещения:** 2024-09-24 08:21:15 (UTC+03:00)
+- **Уровень критичности:** Низкий (Low)
+- **Категория:** Веб-атака (Web Attack)
+- **Сложность задания:** Лёгкая (Easy)
+- **Итоговый вердикт в лабораторной работе:** True Positive (истинное срабатывание)
+- **Действие на конечном устройстве:** Заблокировано (Blocked)
+- **Дата завершения расследования:** 2026-12-25
 
-## 2. Initial Assessment
-The alert was triggered by repeated access attempts associated with a cloud region configured as unauthorized, unused, or unsupported. The lab description states that the activity originated from an IP address geolocated to India.
+## 2. Первичная оценка
+Оповещение было создано из-за повторных попыток доступа, связанных с облачным регионом, который в данной среде был настроен как неразрешённый, неиспользуемый или неподдерживаемый. Согласно описанию лабораторной работы, активность исходила с IP-адреса, геолокация которого указывала на Индию.
 
-The security concern was access to a cloud-hosted target from a region that was not permitted by the environment's policy.
+Основная проблема безопасности заключалась в попытке доступа к облачному ресурсу из региона, который не был разрешён политиками данной среды.
 
-## 3. Evidence Collected
+## 3. Собранные данные
 
-| Field | Observed value |
+| Поле | Обнаруженное значение |
 |---|---|
-| Source IP | `134.209.145.73` |
-| Destination IP | `52.15.206.21` |
-| Username | `test@letsdefend.io` |
-| Request | `POST /accounts/login HTTP/1.1` |
-| HTTP status | `403` |
-| Endpoint operating system | Ubuntu 20.04.02 |
-| Device action | Blocked |
-| Alert severity | Low |
-| Lab verdict | True Positive |
+| IP-адрес источника | `134.209.145.73` |
+| IP-адрес назначения | `52.15.206.21` |
+| Имя пользователя | `test@letsdefend.io` |
+| HTTP-запрос | `POST /accounts/login HTTP/1.1` |
+| HTTP-статус | `403` |
+| Операционная система конечного устройства | Ubuntu 20.04.02 |
+| Действие устройства | Blocked (заблокировано) |
+| Уровень критичности | Low (низкий) |
+| Вердикт лабораторной работы | True Positive |
 
-The lab explanation associates the source traffic with India. The HTTP 403 response indicates that the login request was forbidden; it does not, by itself, prove that authentication succeeded.
+В описании лабораторной работы исходный трафик связывается с Индией. Ответ HTTP 403 означает, что запрос на вход был запрещён. Сам по себе этот статус не доказывает, что аутентификация прошла успешно.
 
-## 4. Investigation
-1. Reviewed the SOC325 alert and its triggering condition.
-2. Identified the source and destination IP addresses and the account involved.
-3. Checked the endpoint information for destination IP `52.15.206.21`; the lab identified the operating system as Ubuntu 20.04.02.
-4. Reviewed the login request: `POST /accounts/login`, which returned HTTP 403.
-5. Checked the device response and confirmed that the action was recorded as **Blocked**.
-6. Used the lab's investigation channels and playbook to reach the final classification.
+## 4. Ход расследования
+1. Изучил оповещение SOC325 и условие, которое вызвало его срабатывание.
+2. Определил IP-адреса источника и назначения, а также учётную запись, указанную в событии.
+3. Проверил информацию о конечном устройстве с IP-адресом назначения `52.15.206.21`. В лабораторной работе была указана операционная система Ubuntu 20.04.02.
+4. Изучил запрос на вход: `POST /accounts/login`. Сервер вернул HTTP 403.
+5. Проверил ответ устройства и установил, что действие было отмечено как **Blocked (заблокировано)**.
+6. Использовал доступные в лабораторной работе материалы и плейбук, чтобы определить итоговую классификацию оповещения.
 
-## 5. Findings
-- The activity matched the alert condition for access attempts from a cloud region configured as unauthorized/unused/unsupported.
-- The login request returned HTTP 403.
-- The endpoint/device action was recorded as Blocked.
-- The LetsDefend lab classified the alert as a **True Positive**.
+## 5. Результаты
+- Активность соответствовала условию оповещения о попытках доступа из облачного региона, настроенного как неразрешённый, неиспользуемый или неподдерживаемый.
+- Запрос на вход завершился ответом HTTP 403.
+- Действие конечного устройства было зафиксировано как Blocked.
+- В лабораторной работе LetsDefend оповещение было классифицировано как **True Positive**.
 
-**Evidence limitation:** The supplied case summary does not include the raw authentication logs, the exact number of requests, or independent IP-geolocation results. These details should not be inferred beyond what the lab report states.
+**Ограничения имеющихся данных:** предоставленная сводка не содержит исходных журналов аутентификации, точного количества запросов или результатов независимой проверки геолокации IP-адреса. Поэтому нельзя делать дополнительные выводы об этих деталях.
 
-## 6. Verdict
-**True Positive (as classified by the LetsDefend lab).**
+## 6. Итоговый вердикт
+**True Positive — истинное срабатывание (согласно классификации LetsDefend).**
 
-The observed activity matched the configured unauthorized-region access rule. The 403 response and blocked device action are consistent with access being denied. The available summary does not establish that the account was successfully compromised.
+Обнаруженная активность соответствовала правилу, запрещающему доступ из неразрешённого региона. Ответ 403 и зафиксированное действие Blocked согласуются с тем, что доступ был отклонён. Однако имеющаяся сводка не подтверждает успешную компрометацию учётной записи.
 
 ## 7. MITRE ATT&CK
-The lab associated the case with the following technique IDs:
+В лабораторной работе с этим случаем были связаны следующие идентификаторы техник:
 - `T1586`
 - `T1078`
 - `T1133`
-- `T1535` — Unused/Unsupported Cloud Regions
+- `T1535` — Unused/Unsupported Cloud Regions (неиспользуемые или неподдерживаемые облачные регионы)
 
-These are reproduced as provided by the lab; the mapping has not been independently validated in this report.
+Идентификаторы приведены в том виде, в котором их предоставила лабораторная работа. Их соответствие данному инциденту в рамках этого отчёта независимо не проверялось.
 
-## 8. Recommended Actions
-- Review cloud access policies and confirm that unused or unsupported regions are restricted.
-- Correlate the source IP and account activity with authentication logs across the relevant time window.
-- Check for successful logins or subsequent suspicious activity involving the account.
-- Review whether similar requests originated from other IP addresses or accounts.
-- Preserve relevant logs and escalate if evidence of successful access or account compromise is found.
+## 8. Рекомендуемые действия
+- Проверить политики доступа к облачным ресурсам и убедиться, что неиспользуемые или неподдерживаемые регионы действительно ограничены.
+- Сопоставить IP-адрес источника и активность учётной записи с журналами аутентификации за соответствующий период.
+- Проверить, были ли успешные входы или последующая подозрительная активность, связанная с этой учётной записью.
+- Проверить, поступали ли похожие запросы с других IP-адресов или от других учётных записей.
+- Сохранить соответствующие журналы и передать инцидент на дальнейшее рассмотрение, если будут обнаружены признаки успешного доступа или компрометации аккаунта.
 
-These are recommendations; the case summary only confirms that the device action was Blocked.
+Это рекомендации по дальнейшим действиям. Сводка лабораторной работы подтверждает только то, что действие устройства было отмечено как Blocked.
 
-## 9. Lessons Learned
-- A cloud-region policy violation can generate a useful security alert even when the login request is denied.
-- HTTP 403 means the request was forbidden; it should not be treated as proof of a successful login.
-- Endpoint context, source/destination details, authentication events, and response actions should be correlated before closing an alert.
-- A True Positive alert does not automatically mean that a compromise succeeded.
+## 9. Полученные знания
+- Нарушение политики доступа по облачным регионам может вызвать полезное оповещение безопасности даже в том случае, если запрос на вход был отклонён.
+- HTTP 403 означает, что запрос запрещён. Его нельзя считать доказательством успешного входа.
+- Перед закрытием оповещения необходимо сопоставлять контекст конечного устройства, IP-адреса источника и назначения, события аутентификации и предпринятые защитные действия.
+- Истинное срабатывание (True Positive) не означает автоматически, что злоумышленнику удалось успешно скомпрометировать систему или аккаунт.
 
-## 10. References
-- LetsDefend alert: SOC325 — Unauthorized Cloud Region Access Attempt
-- [Official lab security report](https://download.cyberlearn.academy/download/download?url=https://files-ld.s3.us-east-2.amazonaws.com/Alert-Reports/277ef695-e75d-4501-bd81-3073a9356df1-unauthorized-cloud-region-access-attempt.pdf)
-- MITRE ATT&CK technique references listed in the lab: T1586, T1078, T1133, T1535
+## 10. Источники
+- Оповещение LetsDefend: SOC325 — Unauthorized Cloud Region Access Attempt
+- [Официальный отчёт лабораторной работы по безопасности](https://download.cyberlearn.academy/download/download?url=https://files-ld.s3.us-east-2.amazonaws.com/Alert-Reports/277ef695-e75d-4501-bd81-3073a9356df1-unauthorized-cloud-region-access-attempt.pdf)
+- Идентификаторы MITRE ATT&CK, указанные в лабораторной работе: T1586, T1078, T1133, T1535
 
 ---
-**Portfolio note:** This is a guided training-lab investigation. The report documents the evidence and conclusions available in the lab summary; it does not claim independent analysis of raw logs or a live cloud environment.
+**Примечание для портфолио:** это расследование в учебной лабораторной работе с пошаговыми подсказками (guided training-lab investigation). Отчёт описывает данные и выводы, доступные в сводке лабораторной работы. Он не заявляет о самостоятельном анализе исходных журналов или реальной облачной инфраструктуры.
