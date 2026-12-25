@@ -1,3 +1,3 @@
-# Brute Force
+# Перебор паролей (Brute Force)
 
-Reports investigating repeated authentication attempts will be added here.
+Здесь будут размещаться отчёты о расследовании повторяющихся попыток аутентификации, которые могут указывать на подбор паролей.
