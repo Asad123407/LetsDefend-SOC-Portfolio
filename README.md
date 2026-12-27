@@ -1,32 +1,14 @@
-# SOC Investigation Portfolio — LetsDefend
+# SOC Portfolio — LetsDefend
 
-Это портфолио моих практических расследований в LetsDefend. Здесь собраны отчёты по анализу SOC-алертов, проверке индикаторов, работе с логами и формированию итоговых выводов.
+## Первые практики
 
-## Investigations
-
-| Alert ID | Investigation | Report |
+| SOC ID | Тип угрозы | Отчёт |
 |---|---|---|
-| SOC101 | Phishing Mail Detected | [Open report](Investigations/SOC101-Phishing-Mail-Detected.md) |
-| SOC121 | Malicious Executable File Detected | [Open report](Investigations/SOC121-Malicious-Executable-File-Detected.md) |
-| SOC140 | Suspicious Task Scheduler | [Open report](Investigations/SOC140-Suspicious-Task-Scheduler.md) |
-| SOC141 | Phishing URL Detected | [Open report](Investigations/SOC141-Phishing-URL-Detected.md) |
-| SOC143 | Password Stealer Detected | [Open report](Investigations/SOC143-Password-Stealer-Detected.md) |
-| SOC257 | VPN Connection from Unauthorized Country | [Open report](Investigations/SOC257-VPN-Connection-From-Unauthorized-Country.md) |
-| SOC325 | Unauthorized Cloud Region Access Attempt | [Open report](Investigations/SOC325-Unauthorized-Cloud-Region-Access-Attempt.md) |
-| SOC335 | CVE-2024-49138 Exploitation Detected | [Open report](Investigations/SOC335-CVE-2024-49138-Exploitation-Detected.md) |
-
-## Report Template
-
-[Investigation Report Template](Reports/Investigation-Report-Template.md)
-
-## About This Portfolio
-
-- Репозиторий создан в образовательных целях и для демонстрации моего прогресса.
-- Практические задания выполняются в разрешённых учебных средах.
-- Я отмечаю, где использовал подсказки, walkthrough или помощь AI.
-- Учебные лабораторные работы не следует путать с расследованиями реальных инцидентов.
-- Не публикую пароли, секреты и конфиденциальные данные.
-
-## Goal
-
-Развиваться в направлении SOC Analyst / Blue Team, улучшать навыки анализа событий безопасности, работы с журналами и расследования инцидентов.
+| SOC101 | Phishing Mail Detected | [Открыть](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/SOC101-Phishing-Mail-Detected.md) |
+| SOC121 | Malicious Executable File Detected | [Открыть](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/SOC121-Malicious-Executable-File-Detected.md) |
+| SOC140 | Suspicious Task Scheduler | [Открыть](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/SOC140-Suspicious-Task-Scheduler.md) |
+| SOC141 | Phishing URL Detected | [Открыть](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/SOC141-Phishing-URL-Detected.md) |
+| SOC143 | Password Stealer Detected | [Открыть](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/SOC143-Password-Stealer-Detected.md) |
+| SOC257 | VPN Connection from Unauthorized Country | [Открыть](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/SOC257-VPN-Connection-From-Unauthorized-Country.md) |
+| SOC325 | Unauthorized Cloud Region Access Attempt | [Открыть](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/SOC325-Unauthorized-Cloud-Region-Access-Attempt.md) |
+| SOC335 | CVE-2024-49138 Exploitation Detected | [Открыть](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/SOC335-CVE-2024-49138-Exploitation-Detected.md) |
