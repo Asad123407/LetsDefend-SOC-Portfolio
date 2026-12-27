@@ -1,26 +1,32 @@
-# Мой путь в SOC — LetsDefend
+# SOC Investigation Portfolio — LetsDefend
 
-Это дневник моего обучения на SOC-аналитика. Здесь я публикую свои практические задания, расследования оповещений и выводы по мере развития навыков.
+Это портфолио моих практических расследований в LetsDefend. Здесь собраны отчёты по анализу SOC-алертов, проверке индикаторов, работе с логами и формированию итоговых выводов.
 
-Каждый день обучения оформляется отдельной записью. Я указываю, что изучал, какие данные анализировал, к каким выводам пришёл и где использовал подсказки или помощь обучающих материалов.
+## Investigations
 
-## Дневник расследований
+| Alert ID | Investigation | Report |
+|---|---|---|
+| SOC101 | Phishing Mail Detected | [Open report](Investigations/SOC101-Phishing-Mail-Detected.md) |
+| SOC121 | Malicious Executable File Detected | [Open report](Investigations/SOC121-Malicious-Executable-File-Detected.md) |
+| SOC140 | Suspicious Task Scheduler | [Open report](Investigations/SOC140-Suspicious-Task-Scheduler.md) |
+| SOC141 | Phishing URL Detected | [Open report](Investigations/SOC141-Phishing-URL-Detected.md) |
+| SOC143 | Password Stealer Detected | [Open report](Investigations/SOC143-Password-Stealer-Detected.md) |
+| SOC257 | VPN Connection from Unauthorized Country | [Open report](Investigations/SOC257-VPN-Connection-From-Unauthorized-Country.md) |
+| SOC325 | Unauthorized Cloud Region Access Attempt | [Open report](Investigations/SOC325-Unauthorized-Cloud-Region-Access-Attempt.md) |
+| SOC335 | CVE-2024-49138 Exploitation Detected | [Open report](Investigations/SOC335-CVE-2024-49138-Exploitation-Detected.md) |
 
-- [День 1 — Моё первое расследование: SOC325](День-01/Первое-расследование-SOC325.md)
-- [День 2 — Password Stealer Detected (SOC143)](День-02/Расследование-SOC143-Password-Stealer.md)
+## Report Template
 
-## Шаблон отчёта
+[Investigation Report Template](Reports/Investigation-Report-Template.md)
 
-[Шаблон расследования](Reports/Investigation-Report-Template.md)
-
-## Важно
+## About This Portfolio
 
 - Репозиторий создан в образовательных целях и для демонстрации моего прогресса.
 - Практические задания выполняются в разрешённых учебных средах.
-- Я честно отмечаю, когда использовал пошаговые подсказки, walkthrough или помощь AI.
+- Я отмечаю, где использовал подсказки, walkthrough или помощь AI.
 - Учебные лабораторные работы не следует путать с расследованиями реальных инцидентов.
 - Не публикую пароли, секреты и конфиденциальные данные.
 
-## Моя цель
+## Goal
 
 Развиваться в направлении SOC Analyst / Blue Team, улучшать навыки анализа событий безопасности, работы с журналами и расследования инцидентов.
